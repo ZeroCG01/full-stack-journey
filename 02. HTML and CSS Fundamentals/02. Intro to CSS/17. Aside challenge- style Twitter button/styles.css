@@ -8,3 +8,15 @@ border color: #cfd9de
 text color: #0f1419
 Remember the font-weight!
 */
+button {
+    color: #0f1419;
+    background-color: white;
+    font-weight: bold;
+    border: 1px solid;
+    border-color: #cfd9de;
+    border-radius: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}

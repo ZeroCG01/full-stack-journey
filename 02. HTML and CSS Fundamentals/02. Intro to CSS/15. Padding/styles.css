@@ -1,6 +1,6 @@
 .card {
     color: #222222;
-    background: lightgray;
+    background-color: lightgray;
     width: 300px;
     margin-top: 50px;
     margin-left: auto;
@@ -10,4 +10,6 @@
     Challenge:
     Add padding to make our card look like
     the provided design */
+    padding-top: 100px;
+    padding-right: 100px;
 }
