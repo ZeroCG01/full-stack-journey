@@ -34,4 +34,7 @@ the blur to 4px and the color to black.
 .underline {
     border-bottom: 4px solid white;
 }
-   
+
+#title {
+    text-shadow: 0px 0px 4px black;
+}

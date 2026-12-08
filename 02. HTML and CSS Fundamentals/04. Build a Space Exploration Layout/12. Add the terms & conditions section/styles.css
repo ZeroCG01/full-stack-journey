@@ -10,13 +10,17 @@ section.
 PS: your layout will likely be disturbed by the <body> 
 tag's default margin.
 */
-
 body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
     color: #82a5ca;
+    text-align: center;
+}
+
+.hero-section {
     background-image: url("images/galaxy.webp");
     background-size: cover;
-    text-align: center;
-    font-family: 'Orbitron', sans-serif;
+    padding: 10px 0 40px 0;
 }
 
 #main-logo {
@@ -35,4 +39,6 @@ body {
 .underline {
     border-bottom: 4px solid white;
 }
+
+
    
