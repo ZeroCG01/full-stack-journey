@@ -7,5 +7,9 @@ function increment() {
 }
 
 // 1. Create a function, save(), which logs out the count when it's called
-
+function save() {
+    console.log(count);
+    count = 0;
+    countEl.innerText = count
+}
 
