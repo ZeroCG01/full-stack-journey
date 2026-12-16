@@ -3,3 +3,10 @@
 // that has the id="error".
 
 
+let error = document.getElementById("error");
+
+function fail(){
+    let message = "Something went wrong, please try again"
+    error.textContent = message;
+}
+

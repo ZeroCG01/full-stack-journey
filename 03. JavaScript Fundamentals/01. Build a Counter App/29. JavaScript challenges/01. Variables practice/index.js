@@ -4,4 +4,11 @@
 
 // Log fullName to the console
 
+let firstName = "Muhammad Alif";
+let lastName = " Ramadhani";
+
+let fullName = firstName + lastName;
+
+console.log(fullName);
+
 
