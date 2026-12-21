@@ -5,4 +5,37 @@ body {
 .container {
     display: flex;
     justify-content: space-around;
+    background-color: teal;
+    text-align: center;
+    padding-bottom: 20px;
+    width: 400px;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.card h3{
+    color: white;
+}
+
+.score {
+    color: red;
+    background-color: black;
+    height: 100px;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    margin: 0 auto 20px auto;
+    border-radius: 10px;
+}
+
+button {
+    background: none;
+    border: 1px solid white;
+    padding: 5px;
+    margin: 3px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
 }
