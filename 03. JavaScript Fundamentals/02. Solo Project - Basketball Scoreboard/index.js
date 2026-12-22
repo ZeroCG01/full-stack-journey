@@ -1,15 +1,15 @@
 let homeScore = document.getElementById("home-score");
 let guestScore = document.getElementById ("guest-score")
 
-let homeScores = 0
-let guestScores = 0
+let homeEl = 0
+let guestEl = 0
 
 
 function incrementHome (points) {
-    homeScores += points
-    homeScore.textContent = homeScores;
+    homeEl += points
+    homeScore.textContent = homeEl;
 }
 function incrementGuest (points) {
-    guestScores += points
-    guestScore.textContent = guestScores;
+    guestEl += points
+    guestScore.textContent = guestEl;
 }
