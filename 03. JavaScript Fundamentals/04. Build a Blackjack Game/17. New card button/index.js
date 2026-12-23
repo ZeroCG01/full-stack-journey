@@ -24,3 +24,8 @@ function startGame() {
 }
 
 // 2. Create a function newCard() that logs out "Drawing a new card from the deck!"
+function newCard(){
+    sumEl.textContent = "Sum: "
+    cardsEl.textContent = "Cards: "
+    messageEl.textContent = "Drawing a new card from the deck!";
+}

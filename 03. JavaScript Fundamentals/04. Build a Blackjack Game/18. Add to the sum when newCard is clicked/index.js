@@ -26,9 +26,10 @@ function startGame() {
 
 function newCard() {
     console.log("Drawing a new card from the deck!")
-    // 1. Create a card variable, and hard code its value to a number (2-11)
-    
-    // 2. Add the new card to the sum variable
-    
+    let card = 7
+    // 1. Create a card variable, and hard code its value to a number (2-11) 
+    sum += card
+    // 2. Add the new card to the sum variable 
+    startGame()
     // 3. Call startGame()
 }
