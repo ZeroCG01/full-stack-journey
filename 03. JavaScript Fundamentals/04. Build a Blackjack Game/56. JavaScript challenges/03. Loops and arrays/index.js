@@ -6,7 +6,19 @@ The 5 largest countries in the world:
 - China
 - India
 - United States
-- Indinesia
+- Indonesia
 - Pakistan
 */
+console.log("The 5 largest countries in the world:")
+
+function countries(){
+    let count = ""
+    for ( let i = 0; i < largeCountries.length; i++){
+        count += "- " + largeCountries[i] + "\n";
+    }
+    return count
+}
+
+console.log(countries())
+
 
