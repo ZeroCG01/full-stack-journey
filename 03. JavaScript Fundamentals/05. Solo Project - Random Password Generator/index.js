@@ -5,3 +5,22 @@ const characters = [
   "#","$","%","^","&","*","(",")","_","-","+","=","{","[","}","]",",","|"," : ",";","<",">",".","?",
   "/"
 ];
+
+let btnGenerate = document.getElementById("btn-generate");
+let kotak1 = document.getElementById("kotak-1");
+let kotak2 = document.getElementById("kotak-2");
+
+btnGenerate.addEventListener("click", function(){
+  kotak1.textContent = generatePassword();
+  kotak2.textContent = generatePassword();
+})
+
+function generatePassword (){
+  let password = ""
+  for (let i = 0; i < 15; i++ ){
+    let random = Math.floor(Math.random() * characters.length)
+
+    password += characters[random]
+  }
+  return password
+}
