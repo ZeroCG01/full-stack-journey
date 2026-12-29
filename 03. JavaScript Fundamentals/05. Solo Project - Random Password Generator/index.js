@@ -9,15 +9,17 @@ const characters = [
 let btnGenerate = document.getElementById("btn-generate");
 let kotak1 = document.getElementById("kotak-1");
 let kotak2 = document.getElementById("kotak-2");
+let inputEl = document.getElementById("length-input")
 
 btnGenerate.addEventListener("click", function(){
-  kotak1.textContent = generatePassword();
-  kotak2.textContent = generatePassword();
+  let length = Number(inputEl.value);
+  kotak1.textContent = generatePassword(length);
+  kotak2.textContent = generatePassword(length);
 })
 
-function generatePassword (){
+function generatePassword (length){
   let password = ""
-  for (let i = 0; i < 15; i++ ){
+  for (let i = 0; i < length; i++ ){
     let random = Math.floor(Math.random() * characters.length)
 
     password += characters[random]

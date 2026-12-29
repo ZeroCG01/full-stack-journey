@@ -7,6 +7,7 @@ inputBtn.addEventListener("click", function() {
     myLeads.push(inputEl.value)
     // Clear out the input field
     renderLeads()
+    inputEl.value = ""
 })
 
 function renderLeads() {
@@ -16,3 +17,9 @@ function renderLeads() {
     }
     ulEl.innerHTML = listItems  
 }
+
+//More effecient method, karena tidak merender semua dari awal cuman menambahkan saja yang baru
+function renderLead() {
+    let listItem = "<li>" + inputEl.value + "</li>";
+    ulEl.innerHTML += listItem
+}   
